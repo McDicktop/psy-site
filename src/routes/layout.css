@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-mist: #e8eef0;
+	--color-ink: #17313a;
+	--color-pine: #2f6b63;
+	--color-sun: #f2c14e;
+	--font-display: 'Literata', Georgia, serif;
+	--font-body: 'Golos Text', system-ui, sans-serif;
+}
+
+body {
+	@apply bg-mist font-body text-ink;
+}
+
+a:focus-visible {
+	@apply outline-2 outline-offset-4 outline-pine;
+}
